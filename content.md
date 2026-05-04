@@ -1,128 +1,91 @@
-# Omnifood
+🥗 HealthyFood — AI-Powered Meal Delivery Landing Page
+A fully responsive landing page for a fictional AI-powered meal delivery service, built with pure HTML5 and CSS3. Designed to showcase modern front-end fundamentals including CSS Grid, Flexbox, responsive design, and UI/UX best practices.
+🔗 Live Demo →
+Show Image
 
-## About Omnifood
+✨ Features
 
-We are a technology company first, but with a major focus on consumer well-being through a healthy diet. Most people are very busy with their jobs, family and friends, and other important activities, which doesn't leave much time for cooking. This might lead to a poor diet and lasting health consequences. We want to solve this problem by using an AI-centric approach. Users can use our app to select their diet and foods they like and dislike, and our AI algorithm will create a custom and individual weekly meal plan. But we don't stop there. We partner with restaurants and other cooking partners to actually cook and deliver all meals from the generated meal plans, in selected cities. All this will be packed up in a monthly subscription, where users can choose between receiving one or two meals per day, every single day of the month.
+Fully Responsive — Mobile-first design across 4 breakpoints (544px / 704px / 944px / 1200px)
+Mobile Navigation — Hamburger menu with full-screen overlay and smooth slide-in animation
+CSS Grid & Flexbox — Complex multi-column layouts built without any CSS framework
+Smooth Interactions — Hover effects, transitions, and card lift animations throughout
+Semantic HTML5 — Proper use of <header>, <main>, <section>, <footer>, <nav>, <figure>
+Component-Driven CSS — Reusable utility classes, a consistent spacing/typography scale
+Ionicons Integration — Icon library loaded via ES module for sharp, scalable icons
 
-## Branding
 
-Headline: A healthy meal delivered to your door, every single day
+## 📸 Screenshots
 
-Brand color: #e67e22
+### 💻 Desktop View
+![Desktop](img/screenshot/desktop-view.png)
 
-## Omnifood Website Content
+### 📱 Mobile View
+![Mobile](img/screenshot/mobile-view.png)
 
-### Summary
 
-The smart 365-days-per-year food subscription that will make you eat healthy again. Tailored to your personal tastes and nutritional needs. We have delivered 250,000+ meals last year!
 
-### Omnifood features
+🛠️ Built With
+TechnologyPurposeHTML5Semantic page structureCSS3Styling, Grid, Flexbox, animationsJavaScript (Vanilla)Mobile nav toggleIonicons 7Icon libraryGoogle Fonts (Rubik)Typography
 
-Never cook again!: Our subscriptions cover 365 days per year, even including major holidays.
-Local and organic: Our cooks only use local, fresh, and organic products to prepare your meals.
-No waste: All our partners only use reusable containers to package all your meals.
-Pause anytime: Going on vacation? Just pause your subscription, and we refund unused days.
+📐 Page Sections
+SectionDescriptionHeader / NavSticky-ready header with logo and CTA nav linkHeroFull-width two-column hero with customer social proofFeatured InLogo strip of press mentionsHow It Works3-step process with app screenshotsMealsMeal cards with dietary tags, nutrition info, and ratingsTestimonials + GalleryCustomer quotes alongside a photo gallery gridPricingTwo-tier pricing cards with feature listsCTA FormSign-up section with name, email, and query fieldsFooterMulti-column footer with social links and navigation
 
-### How Omnifood works
+📱 Responsive Breakpoints
+1200px  →  Large laptop   — font scale reduction, hero gap tightened
+944px  →  Tablet (land)  — 2-col grids, hero stacks, hamburger menu
+704px  →  Tablet (port)  — full single column, CTA image repositions
+544px  →  Mobile         — final font scale, spacing condensed
 
-[Show big app images]
+🚀 Getting Started
+No build tools or dependencies required. Just clone and open.
+bashgit clone https://github.com/your-username/healthyfood.git
+cd healthyfood
+Then open index.html in your browser — or use the Live Server VS Code extension for hot reload.
 
-**Your daily dose of health in 3 simple steps**
+📁 Project Structure
+healthyfood/
+├── index.html
+├── css/
+│   ├── style.css        # Main styles — typography, layout, components
+│   └── media.css      # All responsive media queries
+├── img/
+│   ├── hero.png
+│   ├── customers/       # Customer avatars and testimonial photos
+│   ├── meals/           # Meal card images
+│   ├── gallery/         # Gallery grid images
+│   ├── logos/           # Press logo images
+│   └── app/             # App screenshot images
+└── README.md
 
-Tell us what you like (and what not): Never again waste time thinking about what to eat! Omnifood AI will create a 100% personalized weekly meal plan just for you. It makes sure you get all the nutrients and vitamins you need, no matter what diet you follow!
+🎓 What I Learned
 
-Approve your weekly meal plan: Once per week, approve the meal plan generated for you by Omnifood AI. You can change ingredients, swap entire meals, or even add your own recipes.
+Building complex layouts with CSS Grid (multi-column, asymmetric, and auto-fit grids)
+Writing a design system from scratch — spacing scale, type scale, color tokens, reusable utility classes
+Implementing responsive design without a framework using well-structured media queries
+Creating a mobile navigation overlay with CSS transitions and vanilla JS class toggling
+Using CSS pseudo-elements (::before, ::after) for decorative circular backgrounds behind step images
+Structuring CSS into logical layers — reset → base → layout → components → utilities → queries
 
-Receive meals at convenient time: Best chefs in town will cook your selected meal every day, and we will deliver it to your door whenever works best for you. You can change delivery schedule and address daily!
 
-### Omnifood works with any diet
+🔮 Planned Improvements
 
-Vegetarian
-Vegan
-Pescatarian
-Gluten-free
-Lactose-free
-Keto
-Paleo
-Low FODMAP
-Kid-friendly
+Scroll-triggered fade-in animations (Intersection Observer API)
+Dark mode toggle using CSS custom properties
+Pricing toggle (monthly / yearly billing switch)
+Full accessibility audit (ARIA labels, keyboard navigation, skip link)
+Lighthouse performance optimization (WebP images, lazy loading)
 
-### Sample meals
 
-**Omnifood AI chooses from 5,000+ recipes**
+📄 License
+This project is open source and available under the MIT License.
 
-Meal 1: Japanese Gyozas
+🙏 Acknowledgements
+Design inspired by Jonas Schmedtmann's HTML & CSS course. Built independently as a learning and portfolio project.
 
-- Category: Vegetarian
-- Calories: 650
-- NutriScore (Registered): 74
-- Average rating: 4.9
-- Number reviews: 537
+<p align="center">Made with ❤️ and a lot of CSS</p>
 
-Meal 2: Avocado Salad
 
-- Category: Vegan and Paleo
-- Calories: 400
-- NutriScore (Registered): 92
-- Average rating: 4.8
-- Number reviews: 441
 
-### We offer a free sample meal
 
-[Create simple form for users to sign up]
 
-Healthy, tasty and hassle-free meals are waiting for you. Start eating well today. You can cancel or pause anytime. And the first meal is on us!
 
-### We have 2 pricing plans
-
-Prices include all applicable taxes. Users can cancel at any time.
-
-Starter: $399 per month
-
-- 1 meal per day
-- Order times are between 11am and 9pm
-- Delivery is free
-
-Complete: $649 per month
-
-- 2 meal2 per day
-- Order 24/7
-- Delivery is free
-- Get access to latest recipes
-
-### Photo gallery
-
-[Use the 12 photos we provided]
-
-### Customer testimonials
-
-[Photos of customers included]
-
-Inexpensive, healthy and great-tasting meals, without even having to order manually! It feels truly magical. (Dave Bryson)
-The AI algorithm is crazy good, it chooses the right meals for me every time. It's amazing not to worry about food anymore! (Ben Hadley)
-Omnifood is a life saver! I just started a company, so there's no time for cooking. I couldn't live without my daily meals now! (Steve Miller)
-I got Omnifood for the whole family, and it frees up so much time! Plus, everything is organic and vegan and without plastic. (Hannah Smith)
-
-### Section with logos of featured publications [see images]
-
-### Contact information
-
-Address: 623 Harrison St., 2nd Floor, San Francisco, CA 94107
-Phone: 415-201-6370
-Email: hello@omnifood.com
-
-Social profiles: instagram, facebook, twitter [links to them not available yet]
-
-### Additional links [links not available yet]
-
-Create account
-Sign in
-iOS app
-Android app
-About Omnifood
-For Business
-Cooking partners
-Careers
-Recipe directory
-Help center
-Privacy & terms

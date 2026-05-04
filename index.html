@@ -1,20 +1,506 @@
 <!doctype html>
-<html class="no-js" lang="">
+<html class="no-js" lang="" xmlns="http://www.w3.org/1999/html" xmlns="">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="css/style.css">
-  <title>Omnifood</title>
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapos.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <title>HealthyFood</title>
 
 </head>
 
 <body>
+<header class="header">
+  <img class="logo" alt="HealthyFood logo" src="img/logomain.png"/>
+  <nav class="main-nav">
+    <ul class="main-nav-list">
+      <li><a class="main-nav-link nav-cta" href="#">SignUp/Login</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <h1>A healthy meal delivered to you door , every single day</h1>
-  <script src="js/app.js"></script>
+<main>
+<section class="section-hero">
+  <div class="hero">
+  <div class="hero-text-box">
+    <h1 class="heading-primary">A healthy meal delivered to you door , every single day</h1>
+  <p class="hero-description"> The smart 365-days-per-year food subscription that will
+    you eat healthy again. Tailored to your personal tastes and nutritional
+    needs.
+  </p>
+    <a href="#" class="btn btn-full margin-right-sm">Start eating well</a>
+    <a href="#" class="btn btn-outline">Learn more &darr;</a>
+  <div class="delivered-meals">
+    <div class="delivered-imgs">
+      <img src="img/customers/customer-1.jpg"/>
+      <img src="img/customers/customer-2.jpg"/>
+      <img src="img/customers/customer-3.jpg"/>
+      <img src="img/customers/customer-4.jpg"/>
+      <img src="img/customers/customer-5.jpg"/>
+      <img src="img/customers/customer-6.jpg"/>
+    </div>
+    <p class="delivered-text"><span>250,000+ </span>meals delibvered last year!!</p>
+  </div>
+
+  </div>
+  <div class="hero-img-box">
+    <img src="img/hero.png"
+         class="hero-img"
+         alt="Woman enjoying food ,
+         meals in storage container ,
+         and food bowls on a table" />
+  </div>
+  </div>
+</section>
+
+  <section class="section-featured">
+    <div class="container">
+      <h2 class="heading-featured-in">As Featured in</h2>
+     <div class="logos">
+       <img src="img/logos/logo1_golden_gazette.png" alt="golden gazette logo"/>
+       <img src="img/logos/logo2_ironpress_herald.png" alt="iron press herald logo"/>
+       <img src="img/logos/logo_3.png" alt="logo3 logo" class="logo3"/>
+       <img src="img/logos/logo_5.png" alt="logo5 logo" class="logo5"/>
+       <img src="img/logos/techcrunch.png" alt="techcrunch logo"/>
+     </div>
+    </div>
+  </section>
+  <section class="section-how">
+    <div class="container">
+      <span class="subheading">How it works</span>
+      <h2 class="heading-secondary">
+        Your daily dose of health in 3 simple steps
+      </h2>
+    </div>
+    <div class="container grid grid--2--cols grid--center-v ">
+
+      <!----------STEP -- 01-------------------->
+      <div class="step-text-box">
+        <p class="step-number">01</p>
+        <h3 class="heading-tertiary"> Tell us what you like and (what not !!) </h3>
+        <p class="step-description"> Never
+          again waste time thinking about what to eat!
+          Healthy Food AI will create 100% personalised
+          weekly meal plan just for you .
+          It makes sure you get all the nutrients and
+          vitamins you nedd m ni matter what diet you follow!! </p>
+      </div>
+      <div class="step-img-box">
+        <img class="step-img" alt="iPhone-app preference selection screen app" src="img/app/app-screen-1.png"/>
+      </div>
+
+
+      <!----------STEP -- 02-------------------->
+
+      <div class="step-img-box">
+        <img class="step-img" alt="iPhone-app preference selection screen app" src="img/app/app-screen-1.png"/>
+      </div>
+      <div class="step-text-box">
+        <p class="step-number">02</p>
+        <h3 class="heading-tertiary">
+          Approve your weekly meal plan
+        </h3>
+        <p class="step-description">
+          Once per week, approve the meal plan generated for you by Healthy Food AI.
+          You can change ingredients, swap entire meals, or even add your own recipes.
+        </p>
+      </div>
+
+
+
+      <!----------STEP -- 03-------------------->
+    <div class="step-text-box">
+      <p class="step-number">03</p>
+      <h3 class="heading-tertiary">
+        Receive meals at convenient times
+      </h3>
+      <p class="step-description">
+        Best chefs in town will prepare your selected meals every day, and we will
+        deliver them to your doorstep at your preferred time. You can change the
+        delivery schedule and address anytime.
+      </p>
+    </div>
+    <div class="step-img-box">
+      <img class="step-img" alt="iPhone-app preference selection screen app" src="img/app/app-screen-3.png"/>
+    </div>
+    </div>
+  </section>
+  <section class="section-meals">
+    <div class="container center-text">
+      <span class="subheading">Meals</span>
+      <h2 class="heading-secondary">
+        HealthyFood AI chooses from 5000+ recipes
+      </h2>
+    </div>
+    <div class="container grid grid--3--cols margin-bottom-md">
+      <div class="meal">
+        <img src="img/meals/meal-1.jpg" class="meal-img" alt="Japanese Gyozas" />
+      <div class="meal-content">
+        <div class="meal-tags">
+       <span class="tag tag--vegetarian">Vegetarian</span>
+      </div>
+        <p class="meal-title">Japanese Gyozas</p>
+        <ul class="meal-attributes">
+          <li class="meal-attribute">
+            <ion-icon class="meal-icon" name="flame-outline"></ion-icon>
+            <span><strong>650</strong> calories</span></li>
+          <li class="meal-attribute">
+            <ion-icon class="meal-icon" name="restaurant-outline"></ion-icon><span>Nutriscore &reg; <strong>74</strong></span></li>
+          <li class="meal-attribute">
+            <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+            <span><strong>4.9</strong> rating (441)</span></li>
+        </ul>
+      </div>
+      </div>
+
+      <div class="meal">
+        <img src="img/meals/meal-2.jpg" class="meal-img" alt="Avocado Salad" />
+        <div class="meal-content">
+          <div class="meal-tags">
+            <span class="tag tag--vegan">Vegan</span>
+            <span class="tag tag--paleo">Paleo</span>
+          </div>
+          <p class="meal-title">Avocado Salad</p>
+          <ul class="meal-attributes">
+            <li class="meal-attribute">
+              <ion-icon class="meal-icon" name="flame-outline"></ion-icon>
+              <span><strong>650</strong> calories</span></li>
+            <li class="meal-attribute">
+              <ion-icon class="meal-icon" name="restaurant-outline"></ion-icon><span>Nutriscore &reg; <strong>74</strong></span></li>
+            <li class="meal-attribute">
+              <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+              <span><strong>4.9</strong> rating (537)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="diets">
+        <h3 class="heading-tertiary">Works in any diet:</h3>
+        <ul class="list">
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Vegetarian</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Vegan</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Pescatarian</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Gluten-free</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Lactose-free</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Keto</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Paleo</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Low FOODMAP</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Kid-Friendly</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container all-recipes">
+      <a href="#" class="link">See All Recipes &rarr;</a>
+    </div>
+  </section>
+
+
+  <section class="section-testimonials">
+    <div class="testimonials-container">
+      <span class="subheading">Testimonials</span>
+      <h2 class="heading-secondary">
+        Once you try it you can't go back
+      </h2>
+    <div class="testimonials">
+      <figure class="testimonial">
+        <img src="img/customers/photo-1.png" class="testimonial-img" alt="Photo of customer Rashal" />
+        <blockquote class="testimonial-text">
+          Inexpensive, healthy and great-tasting meals, without even having
+          to order manually! It feels truly magical.
+        </blockquote>
+        <p class="testimonial-name">&mdash; Rashal</p>
+      </figure>
+
+      <figure class="testimonial">
+        <img src="img/customers/photo-2.png" class="testimonial-img" alt="Photo of customer Annie" />
+        <blockquote class="testimonial-text">
+        The AI algorithm is crazy good , it chooses the right meals for me
+          everytime. It's amazing not to worry about food anymore!!
+        </blockquote>
+        <p class="testimonial-name">&mdash; Annie</p>
+      </figure>
+
+
+      <figure class="testimonial">
+        <img src="img/customers/photo-3.png" class="testimonial-img" alt="Photo of customer Senat" />
+        <blockquote class="testimonial-text">
+          HealthyFood is a life saver! I just started a company, so there's no time for cooking. I couldn't
+          live without my daily meals now!
+        </blockquote>
+        <p class="testimonial-name">&mdash; Senat </p>
+      </figure>
+
+
+      <figure class="testimonial">
+        <img src="img/customers/photo-4.png" class="testimonial-img" alt="Photo of customer Janis" />
+        <blockquote class="testimonial-text">
+          I got HealthyFood
+        for the whole family, and it frees up so much time!
+        Plus, everything is organic and vegan and without plastic.
+        </blockquote>
+        <p class="testimonial-name">&mdash; Janis </p>
+      </figure>
+    </div>
+    </div>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-1.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-2.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-3.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-4.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-5.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-6.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-7.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-8.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-9.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-10.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-11.jpg" alt="Photo of Gallery-1" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="img/gallery/gallery-12.jpg" alt="Photo of Gallery-1" />
+      </figure>
+    </div>
+  </section>
+
+
+  <section class="section-pricing">
+    <div class="container center-text">
+      <span class="subheading">Pricing</span>
+      <h2 class="heading-secondary">
+        It costs you less than your restaurant bills!!!
+      </h2>
+    </div>
+    <div class="container grid grid--2--cols">
+      <div class="pricing-plan">
+        <div class="pricing-content">
+        <header class="plan-header">
+        <p class="plan-name"> Starter</p>
+        <p class="plan-price"><span>₹</span>4499/mo</p>
+        <p class="plan-text">That's just ₹149 per meal</p>
+        </header>
+          <ul class="list list-content">
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>1 meal per day</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Order delivery will be at your time!!</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Delivery is free !!</span></li>
+        </ul>
+        <div class="plan-sign-up plan-starter">
+        <a href="#" class="btn btn-full">Start eating well</a>
+        </div>
+        </div>
+        </div>
+      <div class="pricing-plan">
+        <div class="pricing-content">
+        <header class="plan-header">
+        <p class="plan-name">Complete</p>
+        <p class="plan-price"><span>₹</span>7499/mo</p>
+        <p class="plan-text">That's just ₹125 per meal</p>
+        </header>
+          <ul class="list list-content">
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>2 meals per day</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Order delivery will be at your time!!</span></li>
+          <li class="list-item">
+            <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Delivery is free !!</span></li>
+            <li class="list-item">
+              <ion-icon name="checkmark-circle-outline" class="list-icon"></ion-icon><span>Get access to nutritionist</span></li>
+          </ul>
+        <div class="plan-sign-up">
+        <a href="#" class="btn btn-full">Start eating well</a>
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="container">
+     <aside class="plan-details">
+       Prices include all taxes. You can cancel at anytime . Both plans include the following.
+     </aside>
+    </div>
+
+    <div class="container grid grid--4--cols">
+      <div class="feature">
+        <ion-icon class="feature-icon" name="infinite-outline"></ion-icon>
+        <p class="feature-title">Never cook again!</p>
+        <p class="feature-text">
+        Our subscriptions cover 365 days per year,
+        even including major holidays.
+        </p>
+      </div>
+      <div class="feature">
+        <ion-icon class="feature-icon" name="nutrition-outline"></ion-icon>
+        <p class="feature-title">Local or organic!!</p>
+        <p class="feature-text">
+          Our cooks only use local, fresh, and organic products
+          to prepare your meals.
+        </p>
+      </div>
+      <div class="feature">
+        <ion-icon class="feature-icon" name="leaf-outline"></ion-icon>
+        <p class="feature-title">No Waste!!</p>
+        <p class="feature-text">
+         All our partners only use reusable containers to
+          package all your meals.
+        </p>
+      </div>
+      <div class="feature">
+        <ion-icon class="feature-icon" name="pause-circle-outline"></ion-icon>
+        <p class="feature-title">Pause Anytime!!</p>
+        <p class="feature-text">
+          Going on vacation? Just pause your subscription, and we
+          refund unused days.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta">
+      <div class="cta-text-box">
+        <h2 class="heading-secondary">
+          Get your first meal FREE!!
+        </h2>
+        <p class="cta-text">
+          Healthy, tasty and hassle-free meals are waiting for you.
+          Start eating well today. You cancel or pause anytime.And the first meal on us!!
+        </p>
+        <form class="cta-form" action="#">
+          <div class="form-name">
+          <label for="full-name">FULL NAME</label>
+          <input type="text" placeholder="Enter your name" id="full-name" required/>
+          </div>
+          <div class="form-email">
+            <label for="email">EMAIL</label>
+          <input type="email" placeholder="Enter your email" id="email"/>
+          </div>
+          <div class="form-query">
+            <input type="text" placeholder="Enter your Query" required/>
+          </div>
+            <button type="submit" class="cta-button">Submit</button>
+        </form>
+      </div>
+      <div class="cta-img-box" role="img" aria-label="women-enjoying-food">
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container grid grid--footer">
+      <div class="logo-col">
+        <a href="#" class="footer-logo">
+          <img class="logo" alt="HealthyFood logo" src="img/logomain.png"/>
+        </a>
+
+        <ul class="social-links">
+          <li>
+            <a class="footer-link" href="#"
+            ><ion-icon class="social-icon" name="logo-instagram"></ion-icon
+            ></a>
+          </li>
+          <li>
+            <a class="footer-link" href="#"
+            ><ion-icon class="social-icon" name="logo-facebook"></ion-icon
+            ></a>
+          </li>
+          <li>
+            <a class="footer-link" href="#"
+            ><ion-icon class="social-icon" name="logo-twitter"></ion-icon
+            ></a>
+          </li>
+        </ul>
+
+        <p class="copyright">
+          Copyright &copy; 2027 by HealthyFood, Inc. All rights reserved.
+        </p>
+      </div>
+      <div class="address-col">
+        <p class="footer-heading">Contact us</p>
+        <address class="contacts">
+          <p class="address">
+            Anywhere in World
+          </p>
+          <p>
+            <a class="footer-link" href="tel:415-201-6370">415-201-6370</a
+            ><br />
+            <a class="footer-link" href="mailto:divytrivedi24@gmail.com"
+            >divytrivedi24@gmail.com</a>
+          </p>
+        </address>
+      </div>
+      <nav class="nav-col">
+        <p class="footer-heading">Account</p>
+        <ul class="footer-nav">
+          <li><a class="footer-link" href="#">Create account</a></li>
+          <li><a class="footer-link" href="#">Sign in</a></li>
+          <li><a class="footer-link" href="#">iOS app</a></li>
+          <li><a class="footer-link" href="#">Android app</a></li>
+        </ul>
+      </nav>
+
+      <nav class="nav-col">
+        <p class="footer-heading">Company</p>
+        <ul class="footer-nav">
+          <li><a class="footer-link" href="#">About HealthyFood</a></li>
+          <li><a class="footer-link" href="#">For Business</a></li>
+          <li><a class="footer-link" href="#">Cooking partners</a></li>
+          <li><a class="footer-link" href="#">Careers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="nav-col">
+        <p class="footer-heading">Resources</p>
+        <ul class="footer-nav">
+          <li><a class="footer-link" href="#">Recipe directory </a></li>
+          <li><a class="footer-link" href="#">Help center</a></li>
+          <li><a class="footer-link" href="#">Privacy & terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
 
 </body>
-
 </html>
